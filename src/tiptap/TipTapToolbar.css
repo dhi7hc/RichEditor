@@ -1,0 +1,64 @@
+.tiptap-toolbar {
+  display: flex;
+  background: #f5f5f5;
+  padding: 8px;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.tiptap-toolbar-item {
+  border: 0;
+  display: flex;
+  background: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  vertical-align: middle;
+  font-size: 14px;
+  color: #333;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+}
+
+.tiptap-toolbar-item:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.tiptap-toolbar-item.active {
+  background-color: #d0d0d0;
+}
+
+.tiptap-toolbar-item:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.tiptap-toolbar-item-small {
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.tiptap-toolbar-item-danger {
+  color: #d32f2f;
+}
+
+.tiptap-toolbar-item-danger:hover:not(:disabled) {
+  background-color: #ffebee;
+}
+
+.tiptap-toolbar-divider {
+  width: 1px;
+  background-color: #ddd;
+  margin: 4px 4px;
+}
+
+.tiptap-toolbar-item b,
+.tiptap-toolbar-item i,
+.tiptap-toolbar-item u,
+.tiptap-toolbar-item s {
+  font-size: 16px;
+}

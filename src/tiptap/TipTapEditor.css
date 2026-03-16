@@ -1,0 +1,130 @@
+.tiptap-editor-container {
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 900px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.tiptap-editor-wrapper {
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+}
+
+.tiptap-editor-content {
+  min-height: 400px;
+  padding: 15px 20px;
+  font-size: 15px;
+  outline: none;
+  line-height: 1.6;
+  color: #000;
+  text-align: left;
+}
+
+.tiptap-editor-content * {
+  color: inherit;
+}
+
+.tiptap-editor-content p {
+  margin: 0 0 8px 0;
+  color: #000;
+  text-align: left;
+}
+
+.tiptap-editor-content h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  color: rgb(5, 5, 5);
+}
+
+.tiptap-editor-content h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 10px 0 0 0;
+  color: rgb(5, 5, 5);
+  text-transform: uppercase;
+}
+
+.tiptap-editor-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 0 0;
+  color: rgb(5, 5, 5);
+}
+
+.tiptap-editor-content strong {
+  font-weight: bold;
+}
+
+.tiptap-editor-content em {
+  font-style: italic;
+}
+
+.tiptap-editor-content u {
+  text-decoration: underline;
+}
+
+.tiptap-editor-content s {
+  text-decoration: line-through;
+}
+
+.tiptap-editor-content .tiptap-link {
+  color: rgb(33, 111, 219);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tiptap-editor-content .tiptap-link:hover {
+  text-decoration: underline;
+}
+
+.tiptap-editor-content ul,
+.tiptap-editor-content ol {
+  padding-left: 16px;
+  margin: 0 0 8px 0;
+}
+
+.tiptap-editor-content li {
+  margin: 8px 32px 8px 0;
+}
+
+.tiptap-editor-content .tiptap-table {
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.tiptap-editor-content .tiptap-table td,
+.tiptap-editor-content .tiptap-table th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  min-width: 75px;
+  vertical-align: top;
+  text-align: start;
+  position: relative;
+  resize: horizontal;
+  overflow: auto;
+}
+
+.tiptap-editor-content .tiptap-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.tiptap-editor-content .tiptap-table .selectedCell {
+  background-color: #e8f0fe;
+  outline: 2px solid #4a90e2;
+  outline-offset: -2px;
+}
+
+/* Placeholder */
+.tiptap-editor-content p.is-editor-empty:first-child::before {
+  color: #999;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
